@@ -34,4 +34,4 @@ Annual indicators for India (IND, 1991 to 2025) downloaded from World Bank Open 
 4. Run plots.R in RStudio (ggplot2 and patchwork required) and select india_macro_clean.csv to regenerate india_phillips_curve_visual.png.
 
 ## Author
-Vivek Singh — MSc Data Science (2026-2028), Department of Technology, Savitribai Phule Pune University (BSc in Statistics, Mathematics, and Economics, Ewing Christian College, 2022-2025).
+Vivek Singh — MSc Data Science (2026-2028), Department of Technology, Savitribai Phule Pune University (BA in Statistics, Mathematics, and Economics, Ewing Christian College, 2022-2025).
